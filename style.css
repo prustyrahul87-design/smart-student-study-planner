@@ -1,0 +1,1300 @@
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   BODY
+========================================= */
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    min-height: 100vh;
+
+    background:
+        linear-gradient(
+            135deg,
+            #eef2ff,
+            #f8fafc
+        );
+
+    color: #1e293b;
+
+    padding: 30px 20px;
+}
+
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.container {
+
+    width: 1100px;
+
+    max-width: 100%;
+
+    margin: auto;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+header {
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+    margin-bottom: 25px;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+header h1 {
+
+    font-size: 32px;
+
+    margin-bottom: 8px;
+}
+
+header p {
+
+    color: #64748b;
+
+    font-size: 15px;
+}
+
+
+/* =========================================
+   STATISTICS
+========================================= */
+
+.statistics {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+}
+
+
+.stat-card {
+
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.06);
+
+    text-align: center;
+}
+
+
+.stat-card span {
+
+    display: block;
+
+    color: #64748b;
+
+    font-size: 14px;
+
+    margin-bottom: 8px;
+}
+
+
+.stat-card strong {
+
+    font-size: 28px;
+
+    color: #2563eb;
+}
+
+
+/* =========================================
+   FORM
+========================================= */
+
+.task-form {
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+    margin-bottom: 25px;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+
+.task-form h2 {
+
+    font-size: 20px;
+
+    margin-bottom: 20px;
+}
+
+
+/* =========================================
+   FORM GRID
+========================================= */
+
+.form-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 15px;
+}
+
+
+.input-group {
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+
+.input-group label {
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    margin-bottom: 6px;
+
+    color: #475569;
+}
+
+
+.input-group input,
+.input-group select {
+
+    padding: 11px;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 7px;
+
+    font-size: 14px;
+
+    outline: none;
+}
+
+
+.input-group input:focus,
+.input-group select:focus {
+
+    border-color: #2563eb;
+
+    box-shadow:
+        0 0 0 2px rgba(
+            37,
+            99,
+            235,
+            0.1
+        );
+}
+
+
+/* =========================================
+   ADD BUTTON
+========================================= */
+
+.add-btn {
+
+    margin-top: 18px;
+
+    padding: 12px 22px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #2563eb;
+
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.add-btn:hover {
+
+    background: #1d4ed8;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   FILTERS
+========================================= */
+
+.filters {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    background: white;
+
+    padding: 18px 20px;
+
+    border-radius: 12px;
+
+    margin-bottom: 15px;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+
+.filters h2 {
+
+    font-size: 20px;
+}
+
+
+.filter-btn {
+
+    border: none;
+
+    background: #e2e8f0;
+
+    color: #334155;
+
+    padding: 8px 14px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    margin-left: 5px;
+}
+
+
+.filter-btn.active {
+
+    background: #2563eb;
+
+    color: white;
+}
+
+
+/* =========================================
+   TASK CARD
+========================================= */
+
+.task-card {
+
+    background: white;
+
+    border-radius: 12px;
+
+    padding: 20px;
+
+    margin-bottom: 12px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.05);
+
+    border-left: 5px solid #2563eb;
+
+    transition: 0.2s;
+}
+
+
+.task-card:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 20px rgba(
+            0,
+            0,
+            0,
+            0.08
+        );
+}
+
+
+/* =========================================
+   TASK INFORMATION
+========================================= */
+
+.task-info h3 {
+
+    font-size: 18px;
+
+    margin-bottom: 6px;
+}
+
+
+.task-info p {
+
+    color: #64748b;
+
+    margin-bottom: 8px;
+}
+
+
+.task-details {
+
+    display: flex;
+
+    gap: 10px;
+
+    flex-wrap: wrap;
+}
+
+
+.badge {
+
+    padding: 5px 9px;
+
+    border-radius: 5px;
+
+    font-size: 12px;
+
+    font-weight: bold;
+}
+
+
+.high {
+
+    background: #fee2e2;
+
+    color: #b91c1c;
+}
+
+
+.medium {
+
+    background: #fef3c7;
+
+    color: #92400e;
+}
+
+
+.low {
+
+    background: #dcfce7;
+
+    color: #166534;
+}
+
+
+.deadline {
+
+    background: #e0e7ff;
+
+    color: #3730a3;
+}
+
+
+/* =========================================
+   COMPLETED TASK
+========================================= */
+
+.task-card.completed {
+
+    opacity: 0.65;
+
+    border-left-color: #16a34a;
+}
+
+
+.task-card.completed h3 {
+
+    text-decoration: line-through;
+}
+
+
+/* =========================================
+   TASK BUTTONS
+========================================= */
+
+.task-actions {
+
+    display: flex;
+
+    gap: 8px;
+}
+
+
+.complete-btn,
+.delete-btn {
+
+    border: none;
+
+    padding: 9px 12px;
+
+    border-radius: 6px;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 13px;
+}
+
+
+.complete-btn {
+
+    background: #16a34a;
+}
+
+
+.complete-btn:hover {
+
+    background: #15803d;
+}
+
+
+.delete-btn {
+
+    background: #dc2626;
+}
+
+
+.delete-btn:hover {
+
+    background: #b91c1c;
+}
+
+
+/* =========================================
+   EMPTY MESSAGE
+========================================= */
+
+.empty-message {
+
+    background: white;
+
+    padding: 40px;
+
+    text-align: center;
+
+    border-radius: 12px;
+
+    color: #64748b;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+
+    text-align: center;
+
+    margin-top: 30px;
+
+    color: #64748b;
+
+    font-size: 13px;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 750px) {
+
+    .statistics {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+
+    .form-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    .filters {
+
+        flex-direction: column;
+
+        gap: 15px;
+
+        align-items: flex-start;
+    }
+
+
+    .task-card {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+    }
+
+
+    .task-actions {
+
+        width: 100%;
+    }
+
+
+    .complete-btn,
+    .delete-btn {
+
+        flex: 1;
+    }
+
+}
+
+
+@media (max-width: 450px) {
+
+    .statistics {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    header h1 {
+
+        font-size: 25px;
+    }
+
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   BODY
+========================================= */
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    min-height: 100vh;
+
+    background:
+        linear-gradient(
+            135deg,
+            #eef2ff,
+            #f8fafc
+        );
+
+    color: #1e293b;
+
+    padding: 30px 20px;
+}
+
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.container {
+
+    width: 1100px;
+
+    max-width: 100%;
+
+    margin: auto;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+header {
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 16px;
+
+    margin-bottom: 25px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+
+header h1 {
+
+    font-size: 32px;
+
+    margin-bottom: 8px;
+}
+
+
+header p {
+
+    color: #64748b;
+
+    font-size: 15px;
+}
+
+
+.date-box {
+
+    text-align: right;
+
+    background: #eff6ff;
+
+    padding: 12px 18px;
+
+    border-radius: 10px;
+}
+
+
+.date-box span {
+
+    display: block;
+
+    font-size: 12px;
+
+    color: #64748b;
+
+    margin-bottom: 4px;
+}
+
+
+.date-box strong {
+
+    color: #2563eb;
+}
+
+
+/* =========================================
+   STATISTICS
+========================================= */
+
+.statistics {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+}
+
+
+.stat-card {
+
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 12px;
+
+    text-align: center;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.06);
+}
+
+
+.stat-card span {
+
+    display: block;
+
+    color: #64748b;
+
+    font-size: 14px;
+
+    margin-bottom: 8px;
+}
+
+
+.stat-card strong {
+
+    font-size: 28px;
+
+    color: #2563eb;
+}
+
+
+/* =========================================
+   TASK FORM
+========================================= */
+
+.task-form {
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+    margin-bottom: 25px;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+
+.task-form h2 {
+
+    font-size: 20px;
+
+    margin-bottom: 20px;
+}
+
+
+/* =========================================
+   FORM
+========================================= */
+
+.form-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 16px;
+}
+
+
+.input-group {
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+
+.input-group label {
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    color: #475569;
+
+    margin-bottom: 7px;
+}
+
+
+.input-group input,
+.input-group select {
+
+    padding: 12px;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+
+    outline: none;
+
+    background: white;
+}
+
+
+.input-group input:focus,
+.input-group select:focus {
+
+    border-color: #2563eb;
+
+    box-shadow:
+        0 0 0 3px rgba(
+            37,
+            99,
+            235,
+            0.1
+        );
+}
+
+
+/* =========================================
+   ADD BUTTON
+========================================= */
+
+.add-btn {
+
+    margin-top: 20px;
+
+    padding: 12px 24px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #2563eb;
+
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.add-btn:hover {
+
+    background: #1d4ed8;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   TASK HEADER
+========================================= */
+
+.task-header {
+
+    background: white;
+
+    padding: 18px 20px;
+
+    border-radius: 12px;
+
+    margin-bottom: 15px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+
+.task-header h2 {
+
+    font-size: 20px;
+}
+
+
+/* =========================================
+   FILTER BUTTONS
+========================================= */
+
+.filter-btn {
+
+    border: none;
+
+    background: #e2e8f0;
+
+    color: #334155;
+
+    padding: 8px 14px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    margin-left: 5px;
+}
+
+
+.filter-btn:hover {
+
+    background: #cbd5e1;
+}
+
+
+.filter-btn.active {
+
+    background: #2563eb;
+
+    color: white;
+}
+
+
+/* =========================================
+   TASK CARD
+========================================= */
+
+.task-card {
+
+    background: white;
+
+    border-radius: 12px;
+
+    padding: 20px;
+
+    margin-bottom: 12px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 20px;
+
+    border-left: 5px solid #2563eb;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.05);
+
+    transition: 0.2s;
+}
+
+
+.task-card:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+
+.task-card.completed {
+
+    opacity: 0.65;
+
+    border-left-color: #16a34a;
+}
+
+
+.task-card.completed h3 {
+
+    text-decoration: line-through;
+}
+
+
+/* =========================================
+   TASK INFORMATION
+========================================= */
+
+.task-info {
+
+    flex: 1;
+}
+
+
+.task-info h3 {
+
+    font-size: 18px;
+
+    margin-bottom: 7px;
+}
+
+
+.subject {
+
+    color: #64748b;
+
+    margin-bottom: 10px;
+}
+
+
+.task-details {
+
+    display: flex;
+
+    gap: 8px;
+
+    flex-wrap: wrap;
+}
+
+
+/* =========================================
+   BADGES
+========================================= */
+
+.badge {
+
+    padding: 5px 9px;
+
+    border-radius: 5px;
+
+    font-size: 12px;
+
+    font-weight: bold;
+}
+
+
+.high {
+
+    background: #fee2e2;
+
+    color: #b91c1c;
+}
+
+
+.medium {
+
+    background: #fef3c7;
+
+    color: #92400e;
+}
+
+
+.low {
+
+    background: #dcfce7;
+
+    color: #166534;
+}
+
+
+.deadline {
+
+    background: #e0e7ff;
+
+    color: #3730a3;
+}
+
+
+/* =========================================
+   TASK BUTTONS
+========================================= */
+
+.task-actions {
+
+    display: flex;
+
+    gap: 8px;
+}
+
+
+.complete-btn,
+.delete-btn {
+
+    border: none;
+
+    padding: 9px 12px;
+
+    border-radius: 6px;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 13px;
+}
+
+
+.complete-btn {
+
+    background: #16a34a;
+}
+
+
+.complete-btn:hover {
+
+    background: #15803d;
+}
+
+
+.delete-btn {
+
+    background: #dc2626;
+}
+
+
+.delete-btn:hover {
+
+    background: #b91c1c;
+}
+
+
+/* =========================================
+   EMPTY MESSAGE
+========================================= */
+
+.empty-message {
+
+    background: white;
+
+    padding: 45px;
+
+    text-align: center;
+
+    border-radius: 12px;
+
+    color: #64748b;
+}
+
+
+.empty-icon {
+
+    font-size: 45px;
+
+    margin-bottom: 10px;
+}
+
+
+.empty-message h3 {
+
+    color: #334155;
+
+    margin-bottom: 5px;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+
+    text-align: center;
+
+    margin-top: 30px;
+
+    color: #64748b;
+
+    font-size: 13px;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 750px) {
+
+    header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+    }
+
+
+    .date-box {
+
+        text-align: left;
+    }
+
+
+    .statistics {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+
+    .form-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    .task-header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+    }
+
+
+    .task-card {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+
+    .task-actions {
+
+        width: 100%;
+    }
+
+
+    .complete-btn,
+    .delete-btn {
+
+        flex: 1;
+    }
+
+}
+
+
+@media (max-width: 450px) {
+
+    .statistics {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    header h1 {
+
+        font-size: 25px;
+    }
+
+}
